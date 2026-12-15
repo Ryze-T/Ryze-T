@@ -9,7 +9,8 @@
 邮箱：ryze1.0@qq.com
 
 
-## Test
+## CVE-List
+CVE-2026-15969<br>
 CVE-2023-31841<br>
 CVE-2022-40942<br>
 CVE-2022-34115<br>
